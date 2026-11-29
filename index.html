@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safal Chittilappilly</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <a class="logo" href="#">SAFAL</a>
+    <div class="nav-links">
+      <a href="#work">PROJEKTE & SKILLS</a>
+      <a href="#about">ÜBER MICH</a>
+      <a href="#contact">KONTAKT</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <span class="eyebrow">✳ Portfolio</span>
+    <h1>Meinen eigenen<br>Weg <span>finden.</span></h1>
+    <p class="hero-description">
+      Hallo, ich bin Safal Chittilappilly — angehender Informatiker
+      mit Begeisterung für Webentwicklung, Datenbanken und Server-Systeme.
+    </p>
+    <div class="scroll-note">
+      <span>↓</span> FOLGE DEM PFAD ZUM ENTDECKEN
+    </div>
+  </header>
+
+  <main>
+
+    <section class="map" id="work">
+
+      <div class="map-heading">
+        <span class="eyebrow">Meine Schwerpunkte & Projekte</span>
+        <h2>Kleine Entdeckungen.</h2>
+        <p>Drei Stationen aus meiner Informatik-Ausbildung.</p>
+      </div>
+
+      <svg class="trail" viewBox="0 0 1000 1800" preserveAspectRatio="none">
+
+        <path id="baseTrail" d="
+          M 500 0
+          C 500 180, 150 160, 180 400
+          S 850 590, 800 850
+          S 170 1050, 220 1300
+          S 650 1500, 500 1800
+        " />
+
+        <path id="progressTrail" class="progress-path" d="
+          M 500 0
+          C 500 180, 150 160, 180 400
+          S 850 590, 800 850
+          S 170 1050, 220 1300
+          S 650 1500, 500 1800
+        " />
+
+        <circle class="travel-dot" id="travelDot" r="9" cx="500" cy="0" />
+      </svg>
+
+      <!-- STATION 01 -->
+      <article class="stop">
+        <div class="marker">♨️</div>
+
+        <div class="stop-content">
+          <div class="project-image one">
+            <img src="pictures/java.png" alt="Java Projekt">
+          </div>
+
+          <span class="project-number">STATION 01 / 03</span>
+          <h3 class="project-title">Bankverwaltungssystem in Java (OOP)</h3>
+
+          <p class="project-description">
+            Verwaltung und Umsetzung klassischer Bankfunktionen in Java – 
+            von der Kontoerstellung und Überweisungen bis zu Zinsen und Überziehungslimits.
+          </p>
+
+          <div class="tags">
+            <span class="tag">JAVA</span>
+            <span class="tag">OOP</span>
+            <span class="tag" style="color: green;">EASY</span>
+          </div>
+
+          <a class="project-link" href="#contact">MEHR ERFAHREN ↗</a>
+        </div>
+      </article>
+
+      <!-- STATION 02 -->
+      <article class="stop">
+        <div class="marker">🤖</div>
+
+        <div class="stop-content">
+          <div class="project-image two">
+            <img src="pictures/kotlin.png"
+              alt="Code und Datenbanken">
+          </div>
+
+          <span class="project-number">STATION 02 / 03</span>
+          <h3 class="project-title">Connent 4</h3>
+
+          <p class="project-description">
+            Entwicklung und Umsetzung einer interaktiven Connect 4 App in Kotlin mit Jetpack Compose – 
+            vom übersichtlichen Hauptmenü bis zum Minimax-Gegner mit Alpha-Beta-Pruning.
+          </p>
+
+          <div class="tags">
+            <span class="tag">KOTLIN</span>
+            <span class="tag">JETPACK COMPOSE</span>
+            <span class="tag">ALPHA BETA PRUNING</span>
+            <span class="tag" style="color: red;">DIFFICULT</span>
+          </div>
+
+          <a class="project-link" href="#contact">MEHR ERFAHREN ↗</a>
+        </div>
+      </article>
+
+      <!-- STATION 03 -->
+      <article class="stop">
+        <div class="marker">⚡</div>
+
+        <div class="stop-content">
+          <div class="project-image three">
+            <img src="pictures/n8n.png"
+              alt="Server und Infrastruktur">
+          </div>
+
+          <span class="project-number">STATION 03 / 03</span>
+          <h3 class="project-title">Notion Automation</h3>
+
+          <p class="project-description">
+            Automatisierung und Synchronisation von Aufgaben zwischen Google Calendar und Notion mit selbstgehostetem n8n unter Linux und Docker
+          </p>
+
+          <div class="tags">
+            <span class="tag">LINUX</span>
+            <span class="tag">DOCKER</span>
+            <span class="tag">N8N</span>
+            <span class="tag">APIs</span>
+            <span class="tag" style="color: darkgoldenrod;">MEDIUM</span>
+          </div>
+
+          <a class="project-link" href="#contact">MEHR ERFAHREN ↗</a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div>
+        <span class="eyebrow">Ein bisschen über mich</span>
+        <h2>Von Rom über Kerala und Hamburg nach Visp.</h2>
+      </div>
+
+      <div>
+        <p>
+          Ich bin Safal, 18 Jahre alt, und absolviere aktuell die Ausbildung
+          zum Informatiker an der Berufsfachschule Visp (EMVs) mit integrierter
+          Berufsmaturität.
+        </p>
+
+        <p>
+          Durch Stationen in Italien, Indien, Deutschland und der Schweiz
+          bewege ich mich sicher zwischen verschiedenen Kulturen und Sprachen
+          (Malayalam, Englisch, Deutsch und Grundkenntnisse in Französisch).
+        </p>
+
+        <p>
+          Neben dem Programmieren findet man mich auf dem Fussballplatz beim
+          <strong>FC Lalden</strong> oder bei Schulsport-Projekten der EMVs.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <span class="eyebrow">Ziel erreicht</span>
+      <h2>Lass uns etwas<br>aufbauen.</h2>
+      <p>Interesse an einer Zusammenarbeit oder einem Austausch? Schreib mir gerne.</p>
+      <a href="mailto:safal.chittilappilly@edu.vs.ch">E-MAIL SENDEN ↗</a>
+      <p style="margin-top: 18px; font-family: 'DM Mono', monospace; font-size: 12px;">
+        +41 78 250 92 42 · 3930 Visp
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 SAFAL CHITTILAPPILLY.</span>
+    <span>VISP, SCHWEIZ ✳</span>
+    <a href="#">NACH OBEN ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
